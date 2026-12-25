@@ -1,7 +1,5 @@
 #include "move_gen.h"
 
-#include <immintrin.h>
-
 #include <bit>
 
 #include "../../shared/simd.h"
